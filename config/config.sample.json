@@ -1,0 +1,17 @@
+{
+  "chatgpt": {
+    "answerSelector": "div[data-message-author-role=\"assistant\"]",
+    "allMessagesSelector": "div[data-message-author-role]",
+    "chatTitleSelectors": "nav a[aria-current=\"page\"], nav a[data-selected=\"true\"]"
+  },
+  "claude": {
+    "answerSelector": "div[data-testid=\"message_text_content\"]",
+    "chatTitleSelectors": "aside a[aria-current=\"page\"], aside a[data-selected=\"true\"]"
+  },
+  "deepseek": {
+    "virtualRootSelector": "div.ds-virtual-list-visible-items",
+    "itemSelector": "div[data-virtual-list-item-key]",
+    "messageSelector": ".ds-message",
+    "chatTitleSelectors": "aside [data-selected=\"true\"], aside [aria-current=\"page\"]"
+  }
+}

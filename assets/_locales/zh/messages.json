@@ -1,0 +1,114 @@
+{
+  "extName": {
+    "message": "AI Chat Note Master"
+  },
+  "search_placeholder": {
+    "message": "搜索问题、回答或平台…"
+  },
+  "sort_newest": {
+    "message": "最新"
+  },
+  "sort_oldest": {
+    "message": "最早"
+  },
+  "sort_newest_first": {
+    "message": "↓ 最新在前"
+  },
+  "sort_oldest_first": {
+    "message": "↑ 最早在前"
+  },
+  "history_title": {
+    "message": "历史目录"
+  },
+  "unpin_drawer": {
+    "message": "取消固定"
+  },
+  "all_chats": {
+    "message": "全部聊天"
+  },
+  "no_group": {
+    "message": "暂无分组"
+  },
+  "unpin_drawer_title": {
+    "message": "取消固定目录"
+  },
+  "view_history_title": {
+    "message": "查看历史目录"
+  },
+  "count_items": {
+    "message": "条"
+  },
+  "no_matches": {
+    "message": "暂无匹配记录"
+  },
+  "export_success": {
+    "message": "导出成功！"
+  },
+  "export_success_hint": {
+    "message": "您可以直接将下载的文件拖拽至 AI 聊天框中"
+  },
+  "confirm_remove_count": {
+    "message": "确认删除选中的 $COUNT$ 条记录？",
+    "placeholders": {
+      "count": { "content": "$1" }
+    }
+  },
+  "delete": {
+    "message": "删除"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "all_selected_count": {
+    "message": "已全选 $COUNT$ 条",
+    "placeholders": {
+      "count": { "content": "$1" }
+    }
+  },
+  "selected_count_total": {
+    "message": "已选 $SELECTED$ / $TOTAL$ 条",
+    "placeholders": {
+      "selected": { "content": "$1" },
+      "total": { "content": "$2" }
+    }
+  },
+  "select_all_visible": {
+    "message": "全选当前显示"
+  },
+  "unstar_selected": {
+    "message": "取消收藏"
+  },
+  "export_note": {
+    "message": "导出笔记"
+  },
+  "export_count_items": {
+    "message": "Export $COUNT$ 条",
+    "placeholders": {
+      "count": { "content": "$1" }
+    }
+  },
+  "locate_tooltip": {
+    "message": "跳转到原始对话"
+  },
+  "starred_tooltip": {
+    "message": "已收藏"
+  },
+  "alert_no_chat_info": {
+    "message": "该记录缺少会话信息，无法自动切换页面。建议重新收藏该问答后再试。"
+  },
+  "alert_export_failed": {
+    "message": "导出失败，请检查控制台日志"
+  },
+  "backup_export_json": {
+    "message": "Export JSON"
+  },
+  "backup_import_json": {
+    "message": "Import JSON"
+  },
+  "backup_import_overwrite": {
+    "message": "覆盖"
+  },
+  "backup_import_failed": {
+    "message": "导入失败，请确认文件为有效 JSON 且包含 qaItems 或数组。"
+  }
+}

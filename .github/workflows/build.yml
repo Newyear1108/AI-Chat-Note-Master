@@ -1,0 +1,30 @@
+name: Build Extension
+
+on:
+  push:
+    tags:
+      - 'v*'  # 只有在推送 v 开头的标签（如 v1.0.0）时才触发自动打包
+  workflow_dispatch: # 允许你在 GitHub 页面手动触发构建
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - run: npm ci
+      - run: npm run build  # 生成 build/chrome-mv3-prod（含 postbuild 复制 _locales）
+
+      - name: Zip the build
+        run: cd build/chrome-mv3-prod && zip -r ../../extension.zip .
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: extension-zip
+          path: extension.zip

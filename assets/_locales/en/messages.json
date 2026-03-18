@@ -1,0 +1,114 @@
+{
+  "extName": {
+    "message": "AI Chat Note Master"
+  },
+  "search_placeholder": {
+    "message": "Search questions, answers or platform…"
+  },
+  "sort_newest": {
+    "message": "Newest"
+  },
+  "sort_oldest": {
+    "message": "Oldest"
+  },
+  "sort_newest_first": {
+    "message": "↓ Newest first"
+  },
+  "sort_oldest_first": {
+    "message": "↑ Oldest first"
+  },
+  "history_title": {
+    "message": "History"
+  },
+  "unpin_drawer": {
+    "message": "Unpin"
+  },
+  "all_chats": {
+    "message": "All chats"
+  },
+  "no_group": {
+    "message": "No groups"
+  },
+  "unpin_drawer_title": {
+    "message": "Unpin drawer"
+  },
+  "view_history_title": {
+    "message": "View history"
+  },
+  "count_items": {
+    "message": "items"
+  },
+  "no_matches": {
+    "message": "No matching records"
+  },
+  "export_success": {
+    "message": "Export succeeded!"
+  },
+  "export_success_hint": {
+    "message": "You can drag the downloaded file into an AI chat box."
+  },
+  "confirm_remove_count": {
+    "message": "Remove $COUNT$ selected record(s)?",
+    "placeholders": {
+      "count": { "content": "$1" }
+    }
+  },
+  "delete": {
+    "message": "Delete"
+  },
+  "cancel": {
+    "message": "Cancel"
+  },
+  "all_selected_count": {
+    "message": "All $COUNT$ selected",
+    "placeholders": {
+      "count": { "content": "$1" }
+    }
+  },
+  "selected_count_total": {
+    "message": "$SELECTED$ / $TOTAL$ selected",
+    "placeholders": {
+      "selected": { "content": "$1" },
+      "total": { "content": "$2" }
+    }
+  },
+  "select_all_visible": {
+    "message": "Select all visible"
+  },
+  "unstar_selected": {
+    "message": "Unstar selected"
+  },
+  "export_note": {
+    "message": "Export Note"
+  },
+  "export_count_items": {
+    "message": "Export $COUNT$ item(s)",
+    "placeholders": {
+      "count": { "content": "$1" }
+    }
+  },
+  "locate_tooltip": {
+    "message": "Go to original conversation"
+  },
+  "starred_tooltip": {
+    "message": "Starred"
+  },
+  "alert_no_chat_info": {
+    "message": "This record has no chat info. Try starring the Q&A again."
+  },
+  "alert_export_failed": {
+    "message": "Export failed. Check console for details."
+  },
+  "backup_export_json": {
+    "message": "Export JSON"
+  },
+  "backup_import_json": {
+    "message": "Import JSON"
+  },
+  "backup_import_overwrite": {
+    "message": "Overwrite"
+  },
+  "backup_import_failed": {
+    "message": "Import failed. Ensure the file is valid JSON with qaItems or an array."
+  }
+}
